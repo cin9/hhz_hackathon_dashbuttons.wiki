@@ -23,13 +23,15 @@ The first idea might be to just open the button and reprogram the controller. Th
 The DashB needs to contact Amazon whenever it is pushed. Usually the DashB is asleep to save energy. When it is pushed it needs first to enter the WLAN anew. It broadcasts messages to find the WLAN router. Essentially, we can just listen to its wake-up signal to know when the button was pushed. As soon as we captured this event we can react to it, e.g. by calling some IFTTT applet. We will use this approach.
 
 ## Making the DashB ready to use for our purpose
-General steps to make the DashB ready:
 * buy any DashB on Amazon
+* setup a WLAN for the DashB (in our case we use a Raspberry Pi V3 as hotspot)
 * use your Android/iOS phone with Bluetooth and installed Amazon-App to configure the DashB
   * configure the WLAN connection for the DashB
   * DO NOT choose the specific product you wish to buy on click INSTEAD cancel the configuration
-* click the DashB to order a product
-
+* find out the MAC address of the DashB (e.g. Wireshark) 
+* prevent the DashB from contacting Amazon (e.g. by blocking internet for that MAC address)
+* create and run a script that listens to WLAN traffic and throws an event as soon as the DashB tries to connect WLAN
+* create an action that is performed when the event is thrown
 
 ##
 
