@@ -5,7 +5,6 @@
 **We are integrating the Amazon Dash button in our university.**
 
 [[Read how we developed and selected application ideas for IoT-based services|Ideas]]
-[[Development and selection of application ideas for IoT-based services]]
 
 [[Browse the Usecases we developed|Usecases]]
 
@@ -14,8 +13,6 @@
 [[See how we created a prototype during a hackathon|Hackathon]]
 
 [[Minimum Viable Product]]
-
-[[Hacking]]
 
 [[Service implementation with IFTTT]]
 
