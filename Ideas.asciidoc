@@ -9,8 +9,26 @@ At the beginning of the project a brainstorming took place to find basic applica
 
 Using the beacons, lecture notes which are currently required and room scheduling plans should be called up via a smartphone. The sensors should recognize movements in the lecture rooms and indicate by means of an LED status light in front of the lecture rooms whether a room is already occupied. Furthermore, the sensors should be used to determine whether parking spaces are already occupied. The Dash buttons should be used to inform about certain events (for example, a service message to the Facility Management in case of clogged toilets). After internal vote, three ideas were agreed to:
 
-
 • Provide all necessary lecture notes by using beacons for service discovery
 • Service notification to facility management via dirty toilets
 • Motion detection in the lecture room to prevent a current lecture being disturbed (by motion sensor)
+
+Detailed description of the ideas in the ppt-File (German).
+
+At a pre-meeting before the actual Hackathon to evaluate the application ideas with all the teams participating in the Hackathon and the supervising professor, the team decided based on the Dash button on the basis of the feedback for services since this application is very exciting and achievable within two days And other teams have already covered other IoT devices (eg sensors).
+
+Subsequently, each team member has thought about two specific services based on Dash buttons and created a business model canvas for the business-relevant contribution in the university environment.
+
+Business Model Canvases
+
+These services could be divided into three groups based on similar technical implementations:
+• Call service: After pressing the Dash button, an e-mail or SMS is sent to notify a person who is running a service
+• Physical control: After pressing the Dash button, an action is performed (such as switching to the next slide of a PowerPoint presentation)
+• Like / Feedback: After pressing the Dash button, an entry is made in a spreadsheet, for example, Feedback
+After a vote, it was decided to implement one application for each group. The following applications were agreed:
+
+• Services: toilet
+• Like: Poster
+• Physical Control: ViewSwitcher TV Foyer
+
 
