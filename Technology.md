@@ -1,4 +1,4 @@
-# About the Amazon Dash Button
+# 1 About the Amazon Dash Button
 ### What is the Amazon Dash Button?
 "Amazon Dash Button is a Wi-Fi connected device that reorders your favorite product with the press of a button. Each Dash Button is paired with a product of your choice, which is selected through the Amazon App on your Android or iOS smartphone during the set-up process." --Amazon.com
 
@@ -10,7 +10,7 @@ Usually it goes like this:
   * choose the specific product you wish to buy on click
 * click the DashB to order a product
 
-# Hacking the Dash Button
+# 2 Hacking the Dash Button
 
 A very thorough analysis of the DashB and all its components is found here:
 
