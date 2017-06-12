@@ -6,6 +6,8 @@
 https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mit-dem-raspberry-pi-nutzen-hacken/
 
 . When the ARP signal from the dash-button is received by the script, a URL is invoked. This URL leads to the "If this then that"-Webservice and an applet is executed. This applet is used to trigger the service, which can be e.g. sending an SMS to the Faciliy Manager.
+
+
 [[Setup Dash Button]]
 
 [[Service implementation with IFTTT]]
