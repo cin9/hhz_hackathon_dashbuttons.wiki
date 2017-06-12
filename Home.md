@@ -11,7 +11,7 @@
 
 [[Find out more about the technology we used|Technology]]
 
-[[See how we created a prototype during a hackathon|Technology]]
+[[See how we created a prototype during a hackathon|Hackathon]]
 
 [[Minimum Viable Product]]
 
