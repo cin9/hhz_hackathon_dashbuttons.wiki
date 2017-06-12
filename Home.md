@@ -11,6 +11,10 @@
 
 [[Find out more about the technology we used|Technology]]
 
+[[See how we created a prototype during a hackathon|Technology]]
+
+[[Minimum Viable Product]]
+
 [[Hacking]]
 
 [[Service implementation with IFTTT]]
