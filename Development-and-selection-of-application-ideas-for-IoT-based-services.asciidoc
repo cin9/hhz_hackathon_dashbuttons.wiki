@@ -1,0 +1,6 @@
+At the beginning of the project a brainstorming took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
+
+•	Service discovery using Beacons
+•	Sensors such as motion sensors, temperature sensors
+•	Dash-Buttons to Trigger Internet-based services
+•	Audio-Transkription mit Alexa
