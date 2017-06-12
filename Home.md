@@ -13,4 +13,6 @@
 
 [[Hacking]]
 
+[[Service implementation with IFTTT]]
+
 [[Who is in our team? Who did what?|Team]]
