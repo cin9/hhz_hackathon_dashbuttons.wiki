@@ -4,14 +4,13 @@
 
 **We are integrating the Amazon Dash button in our university.**
 
-
-
+[[Read how we developed and selected application ideas for IoT-based services|Ideas]]
 [[Development and selection of application ideas for IoT-based services]]
 
-[[Usecases]]
+[[Browse the Usecases we developed|Usecases]]
 
-[[Technology]]
+[[Find out more about the technology we used|Technology]]
 
 [[Hacking]]
 
-[[Team]]
+[[Who is in our team? Who did what?|Team]]
