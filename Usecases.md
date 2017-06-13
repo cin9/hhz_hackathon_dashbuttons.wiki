@@ -2,9 +2,10 @@
 ### One-click feedback for lectures
 @Daniel
 
-![](http://googledrive.com/host/0BwPW-ghHj6m0b3hZVGEzektTMFEU/)
 ### Service notification for restrooms
-@Daniel
+@Daniel![](https://dl.dropboxusercontent.com/s/rbm9yyg0sk12i3v/Canvas%20Restroom.JPG?dl=0)
+
+
 
 ### Notification for empty coffee material
 @Paulina
