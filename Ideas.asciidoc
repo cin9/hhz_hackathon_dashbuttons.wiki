@@ -32,4 +32,8 @@ After a vote, it was decided to implement one application for each group. The fo
 • Like-button for feedback: someone is delighted by a poster and gives positive feedback by clicken the dash butto
 • Physical Control: ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
 
-Business-related contribution of use cases
+# Business-related contribution of use cases
+
+• Services:
+• Like-button for feedback:
+• Physical Control:
