@@ -18,3 +18,5 @@ https://maker.ifttt.com/trigger/poster_brabantia/with/key/dxpJRFJ8zacPkgcM0wpjxW
 ![](https://dl.dropbox.com/s/peppn9s4psjqs76/Spreadsheet%20Feedback.JPG?dl=0)
 
 For the purpose of "Screen control", no IFTTT service was used because no internet connection is neccessary to achieve the desired goal. Several images were placed in a folder on the raspberry pi for demonstration purposes, which are intended to display the contents of the info screen. Looping through the images was controlled via a small sh-script.
+
+![](https://dl.dropbox.com/s/irayfcp9lkupfiz/Screen%20control.gif?dl=0)
