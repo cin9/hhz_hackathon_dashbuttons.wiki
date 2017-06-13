@@ -1,5 +1,7 @@
-https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mit-dem-raspberry-pi-nutzen-hacken/
-`import datetime
+Below is our python script. It's a slightly modified version of this code found at: https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mit-dem-raspberry-pi-nutzen-hacken/
+Many thanks to Stefan from the "Bastel & Reparatur Blog"!
+
+import datetime
 import logging
 import urllib2
 import sys
@@ -88,5 +90,6 @@ sniff(prn=udp_filter, store=0, filter="udp", lfilter=lambda d: d.src in mac_id_l
 if __name__ == "__main__":
   main()
 
-`
-`xdotool click 1`
+The mouseclick.sh script which is called by the button_pressed_dash4-method only contains of only one line of code:
+xdotool click 1
+It is used for the remote controlled monitor and loops through images stored in a folder
