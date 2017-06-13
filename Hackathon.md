@@ -38,9 +38,8 @@ https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mi
 
 [[Setup Dash Button]]
 
-[[View IoT architecture]]
-
-[[Service implementation with IFTTT]]
+# Architecture
+![](https://dl.dropbox.com/s/xatiiv0dtcbi9w4/Architecture.png?dl=0)
 
 # Service implementation with IFTTT
 
