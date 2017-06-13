@@ -8,7 +8,7 @@
 
 ### Notification for empty coffee material
 @Paulina
-![](https://www.dropbox.com/home?preview=dashbutton.png)
+![](https://dl.dropbox.com/s/rlapwqt6u0ynkzq/physical_disabilities.jpg?dl=0)
 ### Access for people with wheelchair
 @Paulina
 
