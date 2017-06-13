@@ -2,16 +2,16 @@
 
 At the beginning of the project a brainstorming took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
 
-•	Service discovery using Beacons
-•	Sensors such as motion sensors, temperature sensors
-•	Amazon Dash-Buttons to Trigger Internet-based services
-•	Audio-transcription using Amazon Alexa
+* Service discovery using Beacons
+* Sensors such as motion sensors, temperature sensors
+* Amazon Dash-Buttons to Trigger Internet-based services
+* Audio-transcription using Amazon Alexa
 
 Using the beacons, lecture notes which are currently required and room scheduling plans should be called up via a smartphone. The sensors should recognize movements in the lecture rooms and indicate by means of an LED status light in front of the lecture rooms whether a room is already occupied. Furthermore, the sensors should be used to determine whether parking spaces are already occupied. The Dash buttons should be used to inform about certain events (for example, a service message to the Facility Management in case of clogged toilets). After internal vote, three ideas were agreed to:
 
-• Provide all necessary lecture notes by using beacons for service discovery
-• Service notification to facility management via dirty toilets
-• Motion detection in the lecture room to prevent a current lecture being disturbed (by motion sensor)
+* Provide all necessary lecture notes by using beacons for service discovery
+* Service notification to facility management via dirty toilets
+* Motion detection in the lecture room to prevent a current lecture being disturbed (by motion sensor)
 
 Detailed description of the ideas in the ppt-File (German).
 
@@ -55,18 +55,18 @@ Subsequently, each team member has thought about two specific services based on 
 # Grouping of service ideas and final decision
 
 These services could be divided into three groups based on similar technical implementations:
-• Call a service: After pressing the Dash button, an e-mail or SMS is sent to notify a person who is running a service
-• Physical control: After pressing the Dash button, an action on a computer is performed
-• Like-button for feedback: After pressing the Dash button, an entry is made in a spreadsheet. This can be used to log feedback
+* Call a service: After pressing the Dash button, an e-mail or SMS is sent to notify a person who is running a service
+* Physical control: After pressing the Dash button, an action on a computer is performed
+* Like-button for feedback: After pressing the Dash button, an entry is made in a spreadsheet. This can be used to log feedback
 
 After a vote, it was decided to implement one application for each group. The following applications were agreed:
 
-• Services: Call the facility management if the toilet is soild
-• Like-button for feedback: someone is delighted by a poster and gives positive feedback by clicken the dash butto
-• Physical Control: ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
+* Services: Call the facility management if the toilet is soild
+* Like-button for feedback: someone is delighted by a poster and gives positive feedback by clicken the dash butto
+* Physical Control: ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
 
 # Business-related contribution of use cases
 
-• Services:
-• Like-button for feedback:
-• Physical Control:
+* Services:
+* Like-button for feedback:
+* Physical Control:
