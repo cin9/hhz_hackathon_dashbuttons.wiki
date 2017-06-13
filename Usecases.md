@@ -2,8 +2,7 @@
 ### One-click feedback for lectures
 @Daniel
 
-![](https://drive.google.com/file/d/0BwPW-ghHj6m0b3hZVGEzektTMFE/view)
-
+![](http://googledrive.com/host/0BwPW-ghHj6m0b3hZVGEzektTMFEU/)
 ### Service notification for restrooms
 @Daniel
 
