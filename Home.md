@@ -16,4 +16,6 @@
 
 [[Minimum Viable Product]]
 
+[[Learn about IoT methods and architecture|IoT Methods and Architecture]]
+
 [[Who is in our team? Who did what?|Team]]
