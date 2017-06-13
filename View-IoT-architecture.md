@@ -1,0 +1,1 @@
+![](https://dl.dropbox.com/s/xatiiv0dtcbi9w4/Architecture.png?dl=0)
