@@ -1,1 +1,3 @@
 ![blabla](https://photos-2.dropbox.com/t/2/AABEDig1-xRbRjtL-auYiZHeX1-Cjf6nwoHzJkfK19wmFA/12/619692695/png/32x32/3/1497358800/0/2/dashbutton.png/EP-hioIFGAsgAigC/mwLQ0m4hYtSZE0Ar_zklUesuRvNiSPBxiLA3kc0_TwA?dl=0&size=2048x1536&size_mode=3)
+
+For the use case "Physical like Button" and the "Screen Control", we have to wait at least 40 seconds before we can register the next click on the Dash button. Further hacking events could try to solve this hardware based issue in the Amazon Dash buttons.
