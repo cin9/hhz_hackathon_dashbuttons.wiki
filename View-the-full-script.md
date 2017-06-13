@@ -90,6 +90,6 @@ sniff(prn=udp_filter, store=0, filter="udp", lfilter=lambda d: d.src in mac_id_l
 if __name__ == "__main__":
   main()
 
-The mouseclick.sh script which is called by the button_pressed_dash4-method only contains of only one line of code:
-xdotool click 1
+The mouseclick.sh script which is called by the button_pressed_dash4-method contains of only one line of code:
+"xdotool click 1"
 It is used for the remote controlled monitor and loops through images stored in a folder
