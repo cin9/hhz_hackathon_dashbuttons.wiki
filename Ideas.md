@@ -23,6 +23,8 @@ Subsequently, each team member has thought about two specific services based on 
 
 ### One-click feedback for lectures
 ![](https://dl.dropbox.com/s/ao37yr9vcxsn1zd/Canvas%20Feedback%20for%20lectures.JPG?dl=0)
+[Click to enlarge](https://dl.dropbox.com/s/ao37yr9vcxsn1zd/Canvas%20Feedback%20for%20lectures.JPG?dl=0)
+
 
 ### Service notification for restrooms
 ![](https://dl.dropboxusercontent.com/s/rbm9yyg0sk12i3v/Canvas%20Restroom.JPG?dl=0)
