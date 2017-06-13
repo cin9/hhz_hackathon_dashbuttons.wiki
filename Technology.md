@@ -17,3 +17,5 @@ A very thorough analysis of the DashB and all its components is found here:
 https://media.ccc.de/v/33c3-8398-shining_some_light_on_the_amazon_dash_button
 
 # Raspberry Pi V3
+
+# IFTTT
