@@ -28,8 +28,10 @@ In Detail
 
 1.  In a second step, we switched off the router and set up a Raspberry Pi, connected it to the internet and set up a Hotspot. The Hotspot had the same WiFi SSID as the previously used router. Therefore the Dash Button can connect to that WiFi. To prevent communication with Amazon servers and the dash buttons, the Hotspot connects only to a local network with the Raspberry Pi. With Wireshark we got the MAC-Address from the Dash-Button after invoking it.
 
-1.  Now we have to listen to the ARP signal from the Dash Button when pressed. For this puropose we used the python script from the following website:
+1.  Now we have to listen to the ARP signal from the Dash Button when pressed. For this puropose we used a slightly modified script from the following website:
 https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mit-dem-raspberry-pi-nutzen-hacken/
+
+[[View the full script]]
 
 1.  When the ARP signal from the dash-button is received by the script, a URL is invoked. This URL leads to the "If this then that"-Webservice and an applet is executed. This applet is used to trigger the service, which can be e.g. sending an SMS to the Faciliy Manager.
 
