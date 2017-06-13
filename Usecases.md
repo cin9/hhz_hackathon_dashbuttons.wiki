@@ -5,7 +5,6 @@
 ![](https://dl.dropboxusercontent.com/s/rbm9yyg0sk12i3v/Canvas%20Restroom.JPG?dl=0)
 
 
-
 ### Notification for empty coffee material
 ![](https://dl.dropbox.com/s/a0t2qlbwnqn0jpb/empty_coffee.jpg?dl=0)
 
@@ -25,7 +24,7 @@
 ![](https://dl.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
 
 ### Waiter On-Click service
-@Jonas
+![](https://dl.dropbox.com/s/ioywvah1slzbn1k/Waiter.jpg?dl=0)
 
 ### Cab On-Click service
-@Jonas
+![](https://dl.dropbox.com/s/9ottfwxtiearyds/Cab.jpg?dl=0)
