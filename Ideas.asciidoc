@@ -19,7 +19,7 @@ A pre-meeting before the actual Hackathon was held to evaluate the application i
 
 Subsequently, each team member has thought about two specific services based on Dash buttons and created a business model canvas to show the business-relevant contributions of the services in the university environment.
 
-Business Model Canvases
+[[Usecases]] (see all Business Model Canvases)
 
 These services could be divided into three groups based on similar technical implementations:
 • Call a service: After pressing the Dash button, an e-mail or SMS is sent to notify a person who is running a service
