@@ -12,7 +12,9 @@ In advance, all tasks were distributed as follows:
 Daniel:
 - Identify the business-relevant contribution
 - Value Proposition and Service Design
+
 Maximilian:
+
 - Conception / Application
 - Description MVP
 - design and development process
