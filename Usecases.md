@@ -19,10 +19,10 @@
 @Jens
 
 ### Anonymized/randomized Check-in/Check-out
-![](https://www.dropbox.com/s/y0errr5newvtfnn/Check-in%3A-out.jpg?dl=0)
+![](https://dl.dropbox.com/s/y0errr5newvtfnn/Check-in%3A-out.jpg?dl=0)
 
 ### Dishwasher
-![](https://www.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
+![](https://dl.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
 
 ### Waiter On-Click service
 @Jonas
