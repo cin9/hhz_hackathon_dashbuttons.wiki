@@ -18,13 +18,19 @@ Maximilian:
 - Conception / Application
 - Description MVP
 - design and development process
+
 Jens:
+
 - implementation
 - Repository with code and documentation
+
 Jonas:
+
 - IoT design methods
 - Classification in IoT architectures
+
 Paulina:
+
 - Description of team division and responsible persons
 - Presentation: short slide set, demo
 
