@@ -1,10 +1,10 @@
 The team consists of the following team members:
 
-•	Jens Thenent
-•	Maximilian Weisel 
-•	Daniel Bischoff
-•	Jonas Fritzsch 
-•	Paulina Lipinski
+>	Jens Thenent 
+>	Maximilian Weisel 
+>	Daniel Bischoff
+>	Jonas Fritzsch 
+>	Paulina Lipinski
 
 
 In advance, all tasks were distributed as follows:
