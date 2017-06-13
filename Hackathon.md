@@ -38,4 +38,6 @@ https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mi
 
 [[Setup Dash Button]]
 
+[[View IoT architecture]]
+
 [[Service implementation with IFTTT]]
