@@ -2,7 +2,7 @@
 
 **Versatile functionality at the push of a button.**
 
-[![Introduction Video](https://dl.dropbox.com/s/tw664r85y2779tt/Bildschirmfoto%202017-06-13%20um%2011.28.48.png?dl=0)](https://www.youtube.com/watch?v=nMJh1gMNU58)
+[![Introduction Video](https://dl.dropbox.com/s/tw664r85y2779tt/Bildschirmfoto%202017-06-13%20um%2011.28.48.png?dl=0)](https://youtu.be/Ei3MxrpR81o)
 
 **We are integrating the Amazon Dash button in our university.**
 
