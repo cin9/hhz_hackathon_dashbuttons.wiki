@@ -1,5 +1,5 @@
 Below is our python script. It's a slightly modified version of this code found at: https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mit-dem-raspberry-pi-nutzen-hacken/
-Many thanks to Stefan from the "Bastel & Reparatur Blog"!
+Many thanks to Stefan from the "Bastel & Reparatur Blog" for sharing his script!
 
 import datetime
 import logging
