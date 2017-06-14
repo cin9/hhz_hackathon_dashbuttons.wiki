@@ -1,16 +1,16 @@
-# Development and selection of application ideas for IoT based services
+# 1 Collecting Ideas
 
 At the beginning of the project a brainstorming took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
 
-* Service discovery using Beacons
-* Sensors such as motion sensors, temperature sensors
-* Amazon Dash-Buttons to Trigger Internet-based services
-* Audio-transcription using Amazon Alexa
+* **Service discovery using Beacons**: Using the beacons, lecture notes which are currently required and room scheduling plans should be called up via a smartphone.
+* **Sensors such as motion sensors, temperature sensors**: The sensors should recognize movements in the lecture rooms and indicate by means of an LED status light in front of the lecture rooms whether a room is already occupied. Furthermore, the sensors should be used to determine whether parking spaces are already occupied.
+* **Amazon Dash-Buttons to Trigger Internet-based services**: The Dash buttons should be used to inform about certain events (for example, a service message to the Facility Management in case of clogged toilets).
+* **Audio-transcription using Amazon Alexa**: This could be used to document, transcribe or stream a lecture at a university for late-coming or early-leaving students.
 
-Using the beacons, lecture notes which are currently required and room scheduling plans should be called up via a smartphone. The sensors should recognize movements in the lecture rooms and indicate by means of an LED status light in front of the lecture rooms whether a room is already occupied. Furthermore, the sensors should be used to determine whether parking spaces are already occupied. The Dash buttons should be used to inform about certain events (for example, a service message to the Facility Management in case of clogged toilets). After internal vote, three ideas were agreed to:
+After internal vote, three ideas were agreed to:
 
 * Provide all necessary lecture notes by using beacons for service discovery
-* Service notification to facility management via dirty toilets
+* Service notification to facility management in case of dirty toilets
 * Motion detection in the lecture room to prevent a current lecture being disturbed (by motion sensor)
 
 Detailed description of the ideas in the ppt-File (German).
