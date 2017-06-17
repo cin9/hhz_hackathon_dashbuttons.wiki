@@ -48,12 +48,12 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 ![](https://dl.dropbox.com/s/9ottfwxtiearyds/Cab.jpg?dl=0)
 
 
-# Grouping of service ideas and final decision
+# Step 3: Classifaction of use cases and final decision
 
-These services could be divided into three groups based on similar technical implementations:
-* Call a service: After pressing the Dash button, an e-mail or SMS is sent to notify a person who is running a service
-* Physical control: After pressing the Dash button, an action on a computer is performed
-* Like-button for feedback: After pressing the Dash button, an entry is made in a spreadsheet. This can be used to log feedback
+We found that all the use cases we developed could be divided into three groups based on similar technical implementations:
+* Call a service: After pressing the Dash button a certain person is notifed that his/her action is required
+* Physical control: After pressing the Dash button an action is performed that has some impact on the physical world (sound, screen, physical device)
+* Feedback: Pressing the Dash button is means of giving feedback (e.g. 'like') which is documented (e.g. in a spreadsheet)
 
 After a vote, it was decided to implement one application for each group. The following applications were agreed:
 
