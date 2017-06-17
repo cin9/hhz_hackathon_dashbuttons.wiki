@@ -7,6 +7,7 @@
 ## Product 1: Dash Button for Clean Facilities
 
 ### Physical Dimension
+A Raspberry Pi and one Dash Button for each facility (usually two or three: facilites for male, female and disabled persons).
 
 ### Service Dimension
 The requirements for the notification service consists of sending a message (SMS or e-mail) after clicking the button. 
@@ -15,6 +16,8 @@ The requirements for the notification service consists of sending a message (SMS
 ## Product 2: Dash Button to switch View of a Screen
 
 ### Physical Dimension
+A Raspberry Pi which is connected to the screen and one Dash Button.
+
 
 ### Service Dimension
 For the screen control, an action is to be executed on a computer which can interpose between different images. To achieve this, it is sufficient to trigger a send-key command via the Dash button.
@@ -24,6 +27,7 @@ For the use case "Physical like Button" and the "Screen Control", we have to wai
 ## Product 3: Dash Button as 'like' Button for a Poster Session
 
 ### Physical Dimension
+A Raspberry Pi and one Dash Button for each poster.
 
 ### Service Dimension
 The feedback function should count the clicks of the button. To this end, all button clicks are to be written into a spreadsheet which is freely accessible to users of the service. 
