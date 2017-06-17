@@ -9,6 +9,8 @@ Prozessmodellmodellbeschreibung
 iterativ
 parallelisiert
 verteilt
+Pairprogramming
+Code Reviews
 
 ## IoT design methods
 
