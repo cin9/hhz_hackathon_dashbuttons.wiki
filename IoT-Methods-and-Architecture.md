@@ -56,9 +56,9 @@ Value Chain Components, Source: Wikipedia
 
 The firm/organization infrastructure will be optimized through better services. Regular cleaning can be reduced and replaced by cleaning-on-demand. Benefits would be
 
-•	Service when needed
-•	more effective and quicker
-•	cost for regular service can be reduced (cleaning personnel can be utilized according to real need for cleaning) 
+* Service when needed
+* more effective and quicker
+* cost for regular service can be reduced (cleaning personnel can be utilized according to real need for cleaning) 
 
 The Support Activities “Firm Infrastructure” and “Human Resource Management” will profit from the IoT Service and thus support all steps down the value chain.
 
