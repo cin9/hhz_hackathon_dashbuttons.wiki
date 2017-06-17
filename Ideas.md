@@ -1,6 +1,6 @@
 # Step 1 Collecting Ideas
 
-At the beginning of the project a **brainstorming **took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
+At the beginning of the project a **brainstorming** took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
 
 1. **Service discovery using Beacons**: Using the beacons, lecture notes which are currently required and room scheduling plans should be called up via a smartphone.
 1. **Sensors such as motion sensors, temperature sensors**: The sensors should recognize movements in the lecture rooms and indicate by means of an LED status light in front of the lecture rooms whether a room is already occupied. Furthermore, the sensors should be used to determine whether parking spaces are already occupied.
