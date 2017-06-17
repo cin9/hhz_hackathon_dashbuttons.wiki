@@ -58,9 +58,3 @@ After a vote, it was decided to implement one application for each group. The fo
 * **Service Calls:** Call the facility management if the toilet is soild
 * **Like-button for feedback:** someone is delighted by a poster and gives positive feedback by clicken the dash butto
 * **Physical Control:** ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
-
-# Business-related contribution of use cases
-
-* **Services Calls for Facility Management:**
-* **Like-button for feedback:**
-* **Physical Control:**
