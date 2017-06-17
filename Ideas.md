@@ -50,19 +50,19 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 
 # Step 3: Classifaction of use cases and final decision
 
-We found that all the use cases we developed could be divided into three groups based on similar technical implementations:
-* Call a service: After pressing the Dash button a certain person is notifed that his/her action is required
-* Physical control: After pressing the Dash button an action is performed that has some impact on the physical world (sound, screen, physical device)
-* Feedback: Pressing the Dash button is means of giving feedback (e.g. 'like') which is documented (e.g. in a spreadsheet)
+All the use cases we developed can be divided into three groups based on similar technical implementations:
+* **Call a service:** After pressing the Dash button a certain person is notifed that his/her action is required
+* **Feedback:** Pressing the Dash button is means of giving feedback (e.g. 'like') which is documented (e.g. in a spreadsheet)
+* **Physical control:** After pressing the Dash button an action is performed that has some impact on the physical world (sound, screen, physical device)
 
 After a vote, it was decided to implement one application for each group. The following applications were agreed:
 
-* Services: Call the facility management if the toilet is soild
-* Like-button for feedback: someone is delighted by a poster and gives positive feedback by clicken the dash butto
-* Physical Control: ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
+* **Service Calls:** Call the facility management if the toilet is soild
+* **Like-button for feedback:** someone is delighted by a poster and gives positive feedback by clicken the dash butto
+* **Physical Control:** ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
 
 # Business-related contribution of use cases
 
-* Services:
-* Like-button for feedback:
-* Physical Control:
+* **Services Calls for Facility Management:**
+* **Like-button for feedback:**
+* **Physical Control:**
