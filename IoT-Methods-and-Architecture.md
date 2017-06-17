@@ -1,15 +1,15 @@
 
-Classification as IoT architecture
+## Classification as IoT architecture
 
-Design and Development process
+## Design and Development process
 
-IoT design methods
+## IoT design methods
 
-Hackathon
+### Hackathon
 
 Our project was developed in the course of an IoT-Hackathon at the HHZ Research Center in Boeblingen, which took place for two days where students worked intensively together. Five students contributed during the hackathon, each one was assigned a dedicated area of the project. There was also vivid exchange with students of other teams who worked on similar projects, which helped to find solutions to common issues more quickly. A dedicated area inside the building was beneficial for brainstorming ideas and finding creative solutions.
- 
-Living Lab
+
+### Living Lab
 
 The project was conducted in the course of a living lab. The ideas behind this research method is user-centric, experimental research and the exploration of new ideas. The environment provided all the technical equipment and room conditions to explore and experimentally develop new applications. 
  
@@ -24,7 +24,7 @@ Each team member was actively contributing to the project implementation.
 
 
 
-Design Principles
+## Design Principles
 
 The goal is to find principles that manifest common methods and behaviors across various applications, to use and validate them. 
 Upon the design of the architecture the following IoT-design principles were implemented:
@@ -35,7 +35,7 @@ Upon the design of the architecture the following IoT-design principles were imp
 5)	Metaphors: The automatically initiated cleaning request would simulate a user requesting the service. The cleaning personnel would not be able to distinguish between a regular and user-initiated request.
 
 
-Contribution to the Value Chain
+## Contribution to the Value Chain
 
 Applicable in all kind of firms and organizations, the proposed solution can add value to each step of the IoT Value Chain:
 
