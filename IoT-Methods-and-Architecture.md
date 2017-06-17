@@ -4,14 +4,13 @@
 Architekturbild und Einordnung
 
 ## Design and Development process
-
-Prozessmodellmodellbeschreibung
-iterativ
-parallelisiert
-verteilt
-Pairprogramming
-Code Reviews
-TDD
+* Prozessmodellbeschreibung
+* iterativ
+* parallelisiert
+* verteilt
+* Pairprogramming
+* Code Reviews
+* TDD
 
 ## IoT design methods
 
