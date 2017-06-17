@@ -3,6 +3,11 @@
 
 ## Design and Development process
 
+Prozessmodellmodellbeschreibung
+iterativ
+parallelisiert
+verteilt
+
 ## IoT design methods
 
 ### Hackathon
