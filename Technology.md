@@ -42,10 +42,10 @@ https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 ### How does it work?
 Each "Applet" has the format:
 
-IF <event happens> THEN <do some action>
+`IF <event happens> THEN <do some action>`
 
-An <event> might be something as simple as "every morning at 0600 hours".
-An <action> might be "send my the weather forecast by email".
+An `<event>` might be something as simple as "every morning at 0600 hours".
+An `<action>` might be "send my the weather forecast by email".
 
 In our case it is rather:
 
