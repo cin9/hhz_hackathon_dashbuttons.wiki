@@ -12,4 +12,4 @@ A separate MVP was created for each use case.
 
 For the use case "Physical like Button" and the "Screen Control", we have to wait at least 40 seconds before we can register the next click on the Dash button. Further hacking events could try to solve this hardware based issue in the Amazon Dash buttons.
 
-[vollständigen Usecase mit Business Model Canvas]
+[vollständigen Usecase mit Business Model Canvas für Poster]
