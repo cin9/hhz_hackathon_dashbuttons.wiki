@@ -1,4 +1,4 @@
-# Step 1 Collecting Ideas
+# Step 1: Collecting Ideas
 
 At the beginning of the project a **brainstorming** took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
 
