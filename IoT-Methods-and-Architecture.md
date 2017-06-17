@@ -11,6 +11,7 @@ parallelisiert
 verteilt
 Pairprogramming
 Code Reviews
+TDD
 
 ## IoT design methods
 
