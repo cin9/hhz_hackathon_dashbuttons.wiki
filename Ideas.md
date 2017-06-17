@@ -9,7 +9,7 @@ At the beginning of the project a **brainstorming** took place to find basic app
 
 After internal vote the team **agreed to flesh out** the ideas 1, 3 and 2.
 
-Detailed description of the ideas in the ppt-File (German).
+Detailed description of the ideas in the ppt-File (German). [hier fehlt der Link]
 
 A **meeting before the actual Hackathon** was held to evaluate the application ideas with all the teams participating in the Hackathon and the supervising professor. At this event **the team decided to develop use cases based on the Dash Button** to collect feedback and for service invocations since applications with Dash Button were said to be very exciting and achievable within a two day-Hackathon by the other members of the meeting. Furthermore, other teams had already covered different IoT devices (e.g. sensors).
 
