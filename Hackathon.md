@@ -39,7 +39,7 @@ https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mi
 # Architecture
 ![](https://dl.dropbox.com/s/xatiiv0dtcbi9w4/Architecture.png?dl=0)
 
-# Service implementation with IFTTT
+# Service implementation
 
 The "If This Than That" (IFTTT) web service was used to implement the use case "Service notification for restrooms". For this purpose, a new so-called applet was created. This applet was created with the trigger "Maker Webhooks". It causes the event to be executed when a particular URL is called. The action which is carried out consists of the SMS service of IFTTT and sends an SMS to the mobile phone of the Facility Management staff with the information about a service requirement in the relevant toilet (floor, men's or women's bathroom) and the time of the service call. When you press the Dash button, you are now given the exact trigger URL that activates the applet.
 
