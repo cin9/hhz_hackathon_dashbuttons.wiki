@@ -1,4 +1,4 @@
-![blabla](https://photos-2.dropbox.com/t/2/AABEDig1-xRbRjtL-auYiZHeX1-Cjf6nwoHzJkfK19wmFA/12/619692695/png/32x32/3/1497358800/0/2/dashbutton.png/EP-hioIFGAsgAigC/mwLQ0m4hYtSZE0Ar_zklUesuRvNiSPBxiLA3kc0_TwA?dl=0&size=2048x1536&size_mode=3)
+![](https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0)
 
 A separate MVP was created for each use case. 
 * The requirements for the notification service consists of sending a message (SMS or e-mail) after clicking the button. 
