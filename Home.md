@@ -8,8 +8,6 @@
 
 [[Read how we developed and selected application ideas for IoT-based services|Ideas]]
 
-[[Browse the Usecases we developed|Usecases]]
-
 [[Find out more about the technology we used|Technology]]
 
 [[See how we created a prototype during a hackathon|Hackathon]]
