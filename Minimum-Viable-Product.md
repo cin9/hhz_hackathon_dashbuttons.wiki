@@ -1,6 +1,4 @@
-![](https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0)
-
-<img src="https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0" width="48">
+<img src="https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0" width="300">
 
 [Grafik zu jedem Case, was passiert ...]
 
