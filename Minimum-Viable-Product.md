@@ -1,5 +1,8 @@
 ![](https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0)
 
+
+[Grafik zu jedem Case, was passiert ...]
+
 A separate MVP was created for each use case. 
 * The requirements for the notification service consists of sending a message (SMS or e-mail) after clicking the button. 
 * The feedback function should count the clicks of the button. To this end, all button clicks are to be written into a spreadsheet which is freely accessible to users of the service. 
