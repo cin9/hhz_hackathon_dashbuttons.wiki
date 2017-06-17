@@ -3,7 +3,7 @@
 
 [Grafik zu jedem Case, was passiert ...]
 
-[phyische Dimension - Grafik]
+[phyische Dimension - Grafik/Foto]
 
 A separate MVP was created for each use case. 
 * The requirements for the notification service consists of sending a message (SMS or e-mail) after clicking the button. 
