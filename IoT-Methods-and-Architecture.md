@@ -51,7 +51,8 @@ Applicable in all kind of firms and organizations, the proposed solution can add
 
 
  
-![](https://en.wikipedia.org/wiki/File:Porter_Value_Chain.png)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png)
 Value Chain Components, Source: Wikipedia
 
 The firm/organization infrastructure will be optimized through better services. Regular cleaning can be reduced and replaced by cleaning-on-demand. Benefits would be
