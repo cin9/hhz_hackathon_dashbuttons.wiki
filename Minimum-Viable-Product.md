@@ -11,3 +11,5 @@ A separate MVP was created for each use case.
 * For the screen control, an action is to be executed on a computer which can interpose between different images. To achieve this, it is sufficient to trigger a send-key command via the Dash button.
 
 For the use case "Physical like Button" and the "Screen Control", we have to wait at least 40 seconds before we can register the next click on the Dash button. Further hacking events could try to solve this hardware based issue in the Amazon Dash buttons.
+
+[vollständigen Usecase mit Business Model Canvas]
