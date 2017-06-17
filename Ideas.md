@@ -15,38 +15,36 @@ A **meeting before the actual Hackathon** was held to evaluate the application i
 
 Subsequently, each team member came up with two specific **use cases** for Dash Buttons and documented them as a **value proposition canvas** to show the business-relevant contributions of the services in the university environment.
 
-# Value Proposition Canvas for each Service Idea
+# Step 2: Use cases for the Dash Button
 
-### One-click feedback for lectures
+### One-click feedback for lectures (Daniel)
 ![](https://dl.dropbox.com/s/ao37yr9vcxsn1zd/Canvas%20Feedback%20for%20lectures.JPG?dl=0)
 [Click to enlarge](https://dl.dropbox.com/s/ao37yr9vcxsn1zd/Canvas%20Feedback%20for%20lectures.JPG?dl=0)
 
 
-### Service notification for restrooms
+### Service notification for restrooms (Daniel)
 ![](https://dl.dropboxusercontent.com/s/rbm9yyg0sk12i3v/Canvas%20Restroom.JPG?dl=0)
 
-### Notification for empty coffee material
+### Notification for empty coffee material (Paulina)
 ![](https://dl.dropbox.com/s/a0t2qlbwnqn0jpb/empty_coffee.jpg?dl=0)
 
-### Access for people with wheelchair
+### Access for people with wheelchair (Paulina)
 ![](https://dl.dropbox.com/s/rlapwqt6u0ynkzq/physical_disabilities.jpg?dl=0)
 
-### Physical 'like' button
-@Jens
+### Physical 'like' button (Jens)
 
-### Screen control
-@Jens
+### Screen control (Jens)
 
-### Anonymized/randomized Check-in/Check-out
+### Anonymized/randomized Check-in/Check-out (Max)
 ![](https://dl.dropbox.com/s/y0errr5newvtfnn/Check-in%3A-out.jpg?dl=0)
 
-### Dishwasher
+### Dishwasher (Max)
 ![](https://dl.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
 
-### Waiter On-Click service
+### Waiter On-Click service (Jonas)
 ![](https://dl.dropbox.com/s/ioywvah1slzbn1k/Waiter.jpg?dl=0)
 
-### Cab On-Click service
+### Cab On-Click service (Jonas)
 ![](https://dl.dropbox.com/s/9ottfwxtiearyds/Cab.jpg?dl=0)
 
 
