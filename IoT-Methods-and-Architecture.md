@@ -1,6 +1,8 @@
 
 ## Classification as IoT architecture
 
+Architekturbild und Einordnung
+
 ## Design and Development process
 
 Prozessmodellmodellbeschreibung
