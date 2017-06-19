@@ -4,7 +4,7 @@
 The following picture shows the high-level architecture of our project by combining the 3 applications: 
 <br>
 
-<img src="https://dl.dropbox.com/s/xatiiv0dtcbi9w4/Architecture.png?dl=0" width="700">
+<img src="https://github.com/cin9/hhz_hackathon_dashbuttons/blob/master/Dashbutton%40HHZ%20Architecture.jpg" width="700">
 
 Figure 1: Dashbutton@HHZ Architecture
 
