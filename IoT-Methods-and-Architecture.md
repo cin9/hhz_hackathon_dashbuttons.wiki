@@ -11,9 +11,9 @@ Figure 1: Dashbutton@HHZ Architecture
 The picture below shows the IoT Reference Architecture proposed by WSO2. We can map the Dash buttons to the collection of devices which communicate over lightweight protocols with a message broker. In our case the Raspberry Pi is taking over this role and serves as Device Manager. Moreover it does a part of the event processing, in conjunction with the IFTTT web service. The mobile devices and Google Drive service represent the Web / Portal and dahsboard units according to the IoT reference architecture. Identity and Access Management was not implemented as part of the MVP in our project.
 <br>
 <br>
-<img src="https://image.slidesharecdn.com/iot-referencearchitecture-webinar-140702003727-phpapp02/95/a-reference-architecture-for-iot-31-638.jpg?cb=1404261624" width="700">
+<img src="https://docs.wso2.com/download/attachments/57753428/WSO2-IoTS-Reference-Architecture.png?version=1&modificationDate=1464589878000&api=v2" width="700">
 <br>
-Figure 2: A Reference Architecture for IoT proposed by WSO2, Source: https://www.slideshare.net/wso2.org
+Figure 2: A Reference Architecture for IoT proposed by WSO2, Source: http://www.wso2.com
 
 ## Design and Development process
 
