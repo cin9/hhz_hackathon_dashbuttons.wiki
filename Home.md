@@ -6,7 +6,7 @@
 
 **We are integrating the Amazon Dash button in our university.**
 
-[[Read how we developed and selected application ideas for IoT-based services|Ideas]]
+[[Finding Ideas|Ideas]]
 
 Read how we developed and selected application ideas for IoT-based services
 
