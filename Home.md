@@ -10,20 +10,20 @@
 
 Read how we developed and selected application ideas for IoT-based services
 
-[[Technology|Technology]]
+[[2.Technology]]
 
 Find out more about the technology we used
 
-[[Hackathon|Hackathon]]
+[[3.Hackathon]]
 
 See how we created a prototype during a hackathon
 
-[[Minimum Viable Product]]
+[[4.Minimum Viable Product]]
 
-[[IoT Methods and Architecture]]
+[[5.IoT Methods and Architecture]]
 
 Learn about IoT methods and architecture
 
-[[Team]]
+[[6.Team]]
 
 Who is in our team? Who did what?
