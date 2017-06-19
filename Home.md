@@ -24,6 +24,6 @@ See how we created a prototype during a hackathon
 
 Learn about IoT methods and architecture
 
-[[6.Team]]
+[[6.Team|Team]]
 
 Who is in our team? Who did what?
