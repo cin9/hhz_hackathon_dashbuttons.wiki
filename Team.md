@@ -28,6 +28,7 @@ Jonas:
 
 - IoT design methods
 - Classification in IoT architectures
+- Contribution to the Value Chain
 
 Paulina:
 
