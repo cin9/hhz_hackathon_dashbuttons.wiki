@@ -50,6 +50,6 @@ The organization'S infrastructure will be optimized through better services. Reg
 The Support Activities “Firm Infrastructure” and “Human Resource Management” will profit from the IoT Service and thus support all steps down the value chain:
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png" width="500">
 
 Value Chain Components, Source: Wikipedia
