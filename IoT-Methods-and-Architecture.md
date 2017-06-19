@@ -1,18 +1,34 @@
 
-## Classification as IoT architecture
+## Classification as IoT Architecture
 
-Architekturbild und Einordnung
+The following picture shows the high-level architecture of our project by combining the 3 applications: 
+<br>
+
+<img src="https://dl.dropbox.com/s/xatiiv0dtcbi9w4/Architecture.png?dl=0" width="700">
+
+Figure 1: Dashbutton@HHZ Architecture
+
+The picture below shows the IoT Reference Architecture proposed by WSO2. We can map the Dash buttons to the collection of devices which communicate over lightweight protocols with a message broker. In our case the Raspberry Pi is taking over this role and serves as Device Manager. Moreover it does a part of the event processing, in conjunction with the IFTTT web service. The mobile devices and Google Drive service represent the Web / Portal and dahsboard units according to the IoT reference architecture. Identity and Access Management was not implemented as part of the MVP in our project.
+<br>
+<br>
+<img src="https://image.slidesharecdn.com/iot-referencearchitecture-webinar-140702003727-phpapp02/95/a-reference-architecture-for-iot-31-638.jpg?cb=1404261624" width="700">
+<br>
+Figure 2: A Reference Architecture for IoT proposed by WSO2, Source: https://www.slideshare.net/wso2.org
 
 ## Design and Development process
-* Prozessmodellbeschreibung
-* iterativ
-* parallelisiert
-* verteilt
-* Pairprogramming
-* Code Reviews
-* TDD
 
-## IoT design methods
+A hackathon is an event that utilizes the agile methodology of software development. "A hackathon is a highly engaging, continuous event in which people in small groups produce working software prototypes in a limited amount of time." ["What are Hackathons for?", IEEE Software, vol. 32, no. , pp. 60-67, Sept.-Oct. 2015]
+The following picture outlines the process including preparation and rework.
+<br>
+<br>
+<img src="https://csdl-images.computer.org/mags/so/2015/05/figures/mso20150500601.gif" width="800">
+<br>
+Figure 3: Hackathon process, Source: "What are Hackathons for?", IEEE Software, vol. 32, no. , pp. 60-67, Sept.-Oct. 2015
+<br>
+<br>
+During the Pre-hackathon ideas have been created resulting in a value proposition canvas describing each idea. Team rsponsibilities have been assigned during the preparation meetings. During the 2 days of the Hackathon three selected ideas have been implemented in an iterative approach. Pair programming is an agile software development technique has been used and Codereviews have been performed regularily by team members.
+
+## IoT Design Methods
 
 ### Hackathon
 
@@ -42,24 +58,5 @@ Upon the design of the architecture the following IoT-design principles were imp
 3)	Feedback: The user initiated action will be signaled by a LED lights built into the Dash button. It will provide a basic traceability of the initiated action but still not reveal the details of the process (keeping invisibility).
 4)	Observation and Automation: To keep regular cleaning intervals, the cleaning-request would be sent out repeatedly after a predefined time period has been elapsed.
 5)	Metaphors: The automatically initiated cleaning request would simulate a user requesting the service. The cleaning personnel would not be able to distinguish between a regular and user-initiated request.
-
-
-## Contribution to the Value Chain
-
-Applicable in all kind of firms and organizations, the proposed solution can add value to each step of the IoT Value Chain:
-
-
- 
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png)
-Value Chain Components, Source: Wikipedia
-
-The firm/organization infrastructure will be optimized through better services. Regular cleaning can be reduced and replaced by cleaning-on-demand. Benefits would be
-
-* Service when needed
-* more effective and quicker
-* cost for regular service can be reduced (cleaning personnel can be utilized according to real need for cleaning) 
-
-The Support Activities “Firm Infrastructure” and “Human Resource Management” will profit from the IoT Service and thus support all steps down the value chain.
 
 
