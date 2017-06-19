@@ -37,7 +37,7 @@ https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mi
 1.  When the ARP signal from the dash-button is received by the script, a URL is invoked. This URL leads to the "If this then that"-Webservice and an applet is executed. This applet is used to trigger the service, which can be e.g. sending an SMS to the Faciliy Manager.
 
 # Architecture
-![](https://dl.dropbox.com/s/xatiiv0dtcbi9w4/Architecture.png?dl=0)
+<img src="https://github.com/cin9/hhz_hackathon_dashbuttons/blob/master/Dashbutton%40HHZ%20Architecture.jpg" width="700">
 
 # Service implementation
 
