@@ -37,7 +37,7 @@ The feedback function should count the clicks of the button. To this end, all bu
 
 [vollständigen Usecase mit Business Model Canvas für Poster]
 
-# Contribution to the Value Chain
+## Contribution to the Value Chain
 
 For the Product 1 "Dash Button for Clean Facilities" we demonstrate its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
 The organization'S infrastructure will be optimized through better services. Regular cleaning intervals could be reduced and replaced by "cleaning-on-demand". Benefits would be
@@ -49,5 +49,7 @@ The organization'S infrastructure will be optimized through better services. Reg
 
 The Support Activities “Firm Infrastructure” and “Human Resource Management” will profit from the IoT Service and thus support all steps down the value chain:
 
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png" width="400">
+
 Value Chain Components, Source: Wikipedia
