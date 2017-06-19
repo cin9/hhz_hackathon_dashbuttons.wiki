@@ -6,16 +6,24 @@
 
 **We are integrating the Amazon Dash button in our university.**
 
-[[Finding Ideas|Ideas]]
+[[1.Finding Ideas|Ideas]]
 
 Read how we developed and selected application ideas for IoT-based services
 
-[[Find out more about the technology we used|Technology]]
+[[Technology|Technology]]
 
-[[See how we created a prototype during a hackathon|Hackathon]]
+Find out more about the technology we used
+
+[[Hackathon|Hackathon]]
+
+See how we created a prototype during a hackathon
 
 [[Minimum Viable Product]]
 
-[[Learn about IoT methods and architecture|IoT Methods and Architecture]]
+[[IoT Methods and Architecture]]
 
-[[Who is in our team? Who did what?|Team]]
+Learn about IoT methods and architecture
+
+[[Team]]
+
+Who is in our team? Who did what?
