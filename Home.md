@@ -10,7 +10,7 @@
 
 Read how we developed and selected application ideas for IoT-based services
 
-[[2.Technology]]
+[[2.Technology|Technology]]
 
 Find out more about the technology we used
 
