@@ -49,10 +49,10 @@ Each team member was actively contributing to the project implementation.
 
 
 
-## Design Principles
+## IoT Design Principles
 
 The goal is to find principles that manifest common methods and behaviors across various applications, to use and validate them. 
-Upon the design of the architecture the following IoT-design principles were implemented:
+Upon the design of the architecture the following IoT design principles were implemented:
 1)	Invisibility: The infrastructure behind the dash buttons is not visible to the user. No interaction (UI) with any of the other components is need from a user perspective.
 2)	Manual override: The user initiates a predefined process by pressing the dash button. A manual override is not provided or necessary in this case.
 3)	Feedback: The user initiated action will be signaled by a LED lights built into the Dash button. It will provide a basic traceability of the initiated action but still not reveal the details of the process (keeping invisibility).
