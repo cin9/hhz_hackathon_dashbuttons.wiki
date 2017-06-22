@@ -16,6 +16,7 @@ The requirements for the notification service consists of sending a message (SMS
 
 
 ## Product 2: Dash Button to switch View of a Screen
+<img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
 
 ### Physical Dimension
 A Raspberry Pi which is connected to the screen and one Dash Button.
