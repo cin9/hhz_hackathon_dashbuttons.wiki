@@ -40,7 +40,7 @@ After clicking the Dash button a command is sent to IFTTT which writes an entry 
 
 ### Business Dimension
 
-** Use Case:**
+**Use Case:**
 
 A poster session is a typical event on scientific conferences. Beneath every poster a „Like“-button is attached and clearly marked as such. Every time the button is pushed the „Like“-count of this poster increases by one, thus offering a simple means of collecting opinion of the conference visitors.
 A „Best Poster Award“ is given for the poster which has acquired the most „Likes“ at the end of the conference. This can be an incentive to create a particularly good poster and thus increase the quality of the conference contributions. The „Likes“ can also be an simple but helpful feedback for each poster creator, showing a degree of „general interest“.
