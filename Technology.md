@@ -18,6 +18,7 @@ A very thorough analysis of the DashB and all its components is found here:
 https://media.ccc.de/v/33c3-8398-shining_some_light_on_the_amazon_dash_button
 
 <img src="https://dl.dropbox.com/s/6t763b2dsegvyuv/Foto%2013.06.17%2C%2017%2017%2007.jpg?dl=0" width="500">
+
 # Raspberry Pi V3
 
 ### What is a Raspberry Pi?
