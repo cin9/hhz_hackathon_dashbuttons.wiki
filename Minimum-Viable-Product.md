@@ -44,6 +44,8 @@ After clicking the Dash button a command is sent to IFTTT which writes an entry 
 
 ![](https://dl.dropbox.com/s/c63tyori516xsaa/Business%20Model%20Canvas%20Like-Button.png?dl=0)
 
+![](https://dl.dropbox.com/s/26tf1wmdegiyk9a/Use%20Case%20Poster%20Session.png?dl=0)
+
 ## Contribution to the Value Chain
 
 For the Product 1 "Dash Button for Clean Facilities" we demonstrate its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
