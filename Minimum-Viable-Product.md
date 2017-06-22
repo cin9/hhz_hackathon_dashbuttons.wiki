@@ -16,7 +16,7 @@ The requirements for the notification service consists of sending a message (SMS
 
 
 ## Product 2: Dash Button to switch View of a Screen
-<img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
+
 
 ### Physical Dimension
 A Raspberry Pi which is connected to the screen and one Dash Button.
@@ -28,12 +28,13 @@ For the use case "Physical like Button" and the "Screen Control", we have to wai
 
 
 ## Product 3: Dash Button as 'like' Button for a Poster Session
+<img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
 
 ### Physical Dimension
 A Raspberry Pi and one Dash Button for each poster.
 
 ### Service Dimension
-The feedback function should count the clicks of the button. To this end, all button clicks are to be written into a spreadsheet which is freely accessible to users of the service. 
+The feedback function counts the clicks of the button (one for each poster). To this end, all button clicks are written into a spreadsheet which is freely accessible to users of the service. The feedback to the different posters is easily comparable in the spreadsheet by counting the 'likes'.
 
 ### Business Dimension
 
