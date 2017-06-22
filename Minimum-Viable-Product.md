@@ -47,7 +47,9 @@ A „Best Poster Award“ is given for the poster which has acquired the most �
 
 ![](https://dl.dropbox.com/s/26tf1wmdegiyk9a/Use%20Case%20Poster%20Session.png?dl=0)
 
-**Business Model Canvas**
+**Business Model Canvas:**
+
+The following illustration shows how a business model can be derived from the use case. The increase in customer value is clearly evident.
 
 ![](https://dl.dropbox.com/s/c63tyori516xsaa/Business%20Model%20Canvas%20Like-Button.png?dl=0)
 
