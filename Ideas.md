@@ -32,12 +32,12 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 [Click to enlarge](https://dl.dropbox.com/s/rlapwqt6u0ynkzq/physical_disabilities.jpg?dl=0)
 
 ### Physical 'like' button (Jens)
-![](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc1.png)
-[Click to enlarge](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc1.png)
-
-### Screen control (Jens)
 ![](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc2.png)
 [Click to enlarge](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc2.png)
+
+### Screen control (Jens)
+![](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc1.png)
+[Click to enlarge](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc1.png)
 
 ### Anonymized/randomized Check-in/Check-out (Max)
 ![](https://dl.dropbox.com/s/y0errr5newvtfnn/Check-in%3A-out.jpg?dl=0)
