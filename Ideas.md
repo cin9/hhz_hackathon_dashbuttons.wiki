@@ -9,7 +9,7 @@ At the beginning of the project a **brainstorming** took place to find basic app
 
 After internal vote the team **agreed to flesh out** the ideas 1, 2 and 3.
 
-A **meeting before the actual Hackathon** was held to evaluate the IoT-based ideas with all the teams participating in the Hackathon and the supervising professor. At this event **our team decided to develop use cases based on the Amazon Dash-button** to collect feedback and for service invocations since applications with the Amazon Dash-button were said to be very exciting and achievable within a two day-Hackathon by the other members of the meeting. Furthermore, other teams had already covered different IoT-devices (e.g. sensors).
+A **meeting before the actual Hackathon** was held to evaluate the IoT-based ideas with all the teams participating in the Hackathon and the supervising professor. At this event **our team decided to develop use cases based on the Amazon Dash-button** since applications with the Amazon Dash-button were said to be very exciting and achievable within a two day-Hackathon by the other members of the meeting. Furthermore, other teams had already covered different IoT-devices (e.g. sensors).
 
 Subsequently, each team member came up with two specific **use cases** for Dash-buttons and documented them as a **value proposition canvas** to show the business-relevant contributions of these services in the university environment.
 
