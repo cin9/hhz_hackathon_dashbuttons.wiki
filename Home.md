@@ -2,9 +2,10 @@
 
 **Versatile functionality at the push of a button.**
 
+**We are integrating the Amazon Dash button in our university.**
+
 [![Introduction Video](https://dl.dropbox.com/s/tw664r85y2779tt/Bildschirmfoto%202017-06-13%20um%2011.28.48.png?dl=0)](https://youtu.be/Ei3MxrpR81o)
 
-**We are integrating the Amazon Dash button in our university.**
 
 [[Finding Ideas|Ideas]]
 
