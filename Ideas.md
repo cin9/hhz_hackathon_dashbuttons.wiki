@@ -19,24 +19,29 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 ![](https://dl.dropbox.com/s/ao37yr9vcxsn1zd/Canvas%20Feedback%20for%20lectures.JPG?dl=0)
 [Click to enlarge](https://dl.dropbox.com/s/ao37yr9vcxsn1zd/Canvas%20Feedback%20for%20lectures.JPG?dl=0)
 
-
 ### Service notification for restrooms (Daniel)
 ![](https://dl.dropboxusercontent.com/s/rbm9yyg0sk12i3v/Canvas%20Restroom.JPG?dl=0)
+[Click to enlarge](https://dl.dropboxusercontent.com/s/rbm9yyg0sk12i3v/Canvas%20Restroom.JPG?dl=0)
 
 ### Notification for empty coffee material (Paulina)
 ![](https://dl.dropbox.com/s/a0t2qlbwnqn0jpb/empty_coffee.jpg?dl=0)
+[Click to enlarge](https://dl.dropbox.com/s/a0t2qlbwnqn0jpb/empty_coffee.jpg?dl=0)
 
 ### Access for people with wheelchair (Paulina)
 ![](https://dl.dropbox.com/s/rlapwqt6u0ynkzq/physical_disabilities.jpg?dl=0)
+[Click to enlarge](https://dl.dropbox.com/s/rlapwqt6u0ynkzq/physical_disabilities.jpg?dl=0)
 
 ### Physical 'like' button (Jens)
 ![](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc1.png)
+[Click to enlarge](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc1.png)
 
 ### Screen control (Jens)
 ![](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc2.png)
+[Click to enlarge](https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/vpc2.png)
 
 ### Anonymized/randomized Check-in/Check-out (Max)
 ![](https://dl.dropbox.com/s/y0errr5newvtfnn/Check-in%3A-out.jpg?dl=0)
+[Click to enlarge](https://dl.dropbox.com/s/y0errr5newvtfnn/Check-in%3A-out.jpg?dl=0)
 
 ### Dishwasher (Max)
 ![](https://dl.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
@@ -44,10 +49,11 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 
 ### Waiter On-Click service (Jonas)
 ![](https://dl.dropbox.com/s/ioywvah1slzbn1k/Waiter.jpg?dl=0)
+[Click to enlarge](https://dl.dropbox.com/s/ioywvah1slzbn1k/Waiter.jpg?dl=0)
 
 ### Cab On-Click service (Jonas)
 ![](https://dl.dropbox.com/s/9ottfwxtiearyds/Cab.jpg?dl=0)
-
+[Click to enlarge](https://dl.dropbox.com/s/9ottfwxtiearyds/Cab.jpg?dl=0)
 
 # Step 3: Classifaction of use cases and final decision
 
