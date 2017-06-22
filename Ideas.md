@@ -1,17 +1,17 @@
 # Step 1: Collecting Ideas
 
-At the beginning of the project a **brainstorming** took place to find basic applications for IoT-based services in the university environment. The following IoT solutions were considered by the team:
+At the beginning of the project a **brainstorming** took place to find basic applications for IoT-based services in the university environment under the restriction of the devices that could be made available for the hackathon. **Trello** was used to share the elaborations of the individual ideas with the team members. The discussions about the ideas took place online via the **Discord** VoIP application. The following IoT solutions were considered by the team:
 
 1. **Service discovery using Beacons**: Using the beacons, lecture notes which are currently required and room scheduling plans should be called up via a smartphone.
 1. **Sensors such as motion sensors, temperature sensors**: The sensors should recognize movements in the lecture rooms and indicate by means of an LED status light in front of the lecture rooms whether a room is already occupied. Furthermore, the sensors should be used to determine whether parking spaces are already occupied.
-1. **Amazon Dash-Buttons to Trigger Internet-based services**: The Dash buttons should be used to inform about certain events (for example, a service message to the Facility Management in case of clogged toilets).
+1. **Amazon Dash-buttons to trigger Internet-based services**: The Amazon Dash-buttons should be used to inform about certain events (for example, a service message to the Facility Management in case of clogged toilets).
 1. **Audio-transcription using Amazon Alexa**: This could be used to document, transcribe or stream a lecture at a university for late-coming or early-leaving students.
 
-After internal vote the team **agreed to flesh out** the ideas 1, 3 and 2.
+After internal vote the team **agreed to flesh out** the ideas 1, 2 and 3.
 
-A **meeting before the actual Hackathon** was held to evaluate the application ideas with all the teams participating in the Hackathon and the supervising professor. At this event **the team decided to develop use cases based on the Dash Button** to collect feedback and for service invocations since applications with Dash Button were said to be very exciting and achievable within a two day-Hackathon by the other members of the meeting. Furthermore, other teams had already covered different IoT devices (e.g. sensors).
+A **meeting before the actual Hackathon** was held to evaluate the IoT-based ideas with all the teams participating in the Hackathon and the supervising professor. At this event **our team decided to develop use cases based on the Amazon Dash-button** to collect feedback and for service invocations since applications with the Amazon Dash-button were said to be very exciting and achievable within a two day-Hackathon by the other members of the meeting. Furthermore, other teams had already covered different IoT-devices (e.g. sensors).
 
-Subsequently, each team member came up with two specific **use cases** for Dash Buttons and documented them as a **value proposition canvas** to show the business-relevant contributions of the services in the university environment.
+Subsequently, each team member came up with two specific **use cases** for Dash-buttons and documented them as a **value proposition canvas** to show the business-relevant contributions of these services in the university environment.
 
 # Step 2: Use cases for the Dash Button
 
@@ -57,13 +57,13 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 
 # Step 3: Classifaction of use cases and final decision
 
-All the use cases we developed can be divided into three groups based on similar technical implementations:
-* **Call a service:** After pressing the Dash button a certain person is notifed that his/her action is required
-* **Feedback:** Pressing the Dash button is means of giving feedback (e.g. 'like') which is documented (e.g. in a spreadsheet)
-* **Physical control:** After pressing the Dash button an action is performed that has some impact on the physical world (sound, screen, physical device)
+All the use cases we developed were divided into three groups based on similar technical implementations:
+* **Service Calls:** After pressing the Dash-button a certain person is notifed that their action is required
+* **Feedback:** Pressing the Dash button for giving feedback which is documented e.g. in a spreadsheet
+* **Physical control:** After pressing the Dash-button an action is performed that has some impact on the physical world (sound, screen, physical device)
 
-After a vote, it was decided to implement one application for each group. The following applications were agreed:
+After a vote, our team decided to implement one idea of each group. The following ideas were agreed to:
 
-* **Service Calls:** Call the facility management if the toilet is soild
-* **Like-button for feedback:** someone is delighted by a poster and gives positive feedback by clicken the dash butto
-* **Physical Control:** ViewSwitcher TV Foyer (switching to the next slide of a PowerPoint presentation) 
+* **Service notification for restrooms (Service Calls):** Notify the facility management via SMS to their mobile phone in case the toilets are dirty, the wash basins are clogged or paper towels are missing etc.
+* **Physical 'Like'-button for a Poster Session (Feedback):** When someone is delighted by a poster on a scientific conferences, they can easily give positive feedback by clicking the Dash-button attached to that poster
+* **Screen control (Physical Control):** Switch the view of a Info-Screen in the foyer of the university to immediatley get the information someone is interested in 
