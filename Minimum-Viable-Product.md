@@ -1,31 +1,31 @@
 <img src="https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0" width="300">
 
-[Grafik zu jedem Case, was passiert ...]
-
 [phyische Dimension - Grafik/Foto]
 
 ## Product 1: Dash Button for Clean Facilities
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp1.png" width="500">
 
-
 ### Physical Dimension
 A Raspberry Pi and one Dash Button for each facility (usually two or three: facilites for male, female and disabled persons).
 
 ### Service Dimension
-The requirements for the notification service consists of sending a message (SMS or e-mail) after clicking the button. 
+After clicking the Dash button the facility management is informed and the room gets cleaned.
 
+### Technical Dimension
+After clicking the Dash button a command is sent to IFTTT which triggers an SMS message which is sent to a pre-defined telephone number. The SMS contains the room number, time and the room news to be checked/cleaned.
 
 ## Product 2: Dash Button to switch View of a Screen
-
+<img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp3.png" width="500">
 
 ### Physical Dimension
 A Raspberry Pi which is connected to the screen and one Dash Button.
 
-
 ### Service Dimension
-For the screen control, an action is to be executed on a computer which can interpose between different images. To achieve this, it is sufficient to trigger a send-key command via the Dash button.
-For the use case "Physical like Button" and the "Screen Control", we have to wait at least 40 seconds before we can register the next click on the Dash button. Further hacking events could try to solve this hardware based issue in the Amazon Dash buttons.
+On each click of the button the computer simply cycles through different images. 
 
+### Technical Dimension
+Clicking the button triggers an event on the computer which makes it change the current view. This is achieved simply by sending a key-command (in our case a mouse click).
+For the use case "Physical like Button" and the "Screen Control", we have to wait at least 40 seconds before we can register the next click on the Dash button. Further hacking events could try to solve this hardware based issue in the Amazon Dash buttons.
 
 ## Product 3: Dash Button as 'like' Button for a Poster Session
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
@@ -34,7 +34,11 @@ For the use case "Physical like Button" and the "Screen Control", we have to wai
 A Raspberry Pi and one Dash Button for each poster.
 
 ### Service Dimension
-The feedback function counts the clicks of the button (one for each poster). To this end, all button clicks are written into a spreadsheet which is freely accessible to users of the service. The feedback to the different posters is easily comparable in the spreadsheet by counting the 'likes'.
+The feedback function counts the clicks of the button (one for each poster), thereby making them easily comparable.
+
+### Technical Dimension
+After clicking the Dash button a command is sent to IFTTT which writes an entry into a spreadsheet on Google drive. This file is openly accesible to the host of the poster session.
+
 
 ### Business Dimension
 
