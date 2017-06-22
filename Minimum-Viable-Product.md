@@ -5,6 +5,8 @@
 [phyische Dimension - Grafik/Foto]
 
 ## Product 1: Dash Button for Clean Facilities
+<img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp1.png" width="500">
+
 
 ### Physical Dimension
 A Raspberry Pi and one Dash Button for each facility (usually two or three: facilites for male, female and disabled persons).
