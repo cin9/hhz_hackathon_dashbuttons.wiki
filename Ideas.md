@@ -40,6 +40,7 @@ Subsequently, each team member came up with two specific **use cases** for Dash 
 
 ### Dishwasher (Max)
 ![](https://dl.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
+[Click to enlarge](https://dl.dropbox.com/s/brspbbouto4eggv/Dishwasher.jpg?dl=0)
 
 ### Waiter On-Click service (Jonas)
 ![](https://dl.dropbox.com/s/ioywvah1slzbn1k/Waiter.jpg?dl=0)
