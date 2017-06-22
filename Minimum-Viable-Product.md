@@ -1,7 +1,3 @@
-<img src="https://dl.dropbox.com/s/pbrlpqu20th22sy/dashbutton.png?dl=0" width="300">
-
-[phyische Dimension - Grafik/Foto]
-
 ## Product 1: Dash Button for Clean Facilities
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp1.png" width="500">
 
