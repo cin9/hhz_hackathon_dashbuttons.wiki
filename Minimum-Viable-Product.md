@@ -43,7 +43,6 @@ After clicking the Dash button a command is sent to IFTTT which writes an entry 
 [vollständigen Usecase mit Business Model Canvas für Poster]
 
 ![](https://dl.dropbox.com/s/c63tyori516xsaa/Business%20Model%20Canvas%20Like-Button.png?dl=0)
-[Click to enlarge](dl://www.dropbox.com/s/c63tyori516xsaa/Business%20Model%20Canvas%20Like-Button.png?dl=0)
 
 ## Contribution to the Value Chain
 
