@@ -21,6 +21,8 @@ See how we created a prototype during a hackathon
 
 [[Minimum Viable Product]]
 
+Learn about our 3 product ideas and the contribution to the value chain
+
 [[IoT Methods and Architecture]]
 
 Learn about IoT methods and architecture
