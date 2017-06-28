@@ -39,6 +39,8 @@ https://blog.thesen.eu/aktuellen-dash-button-oder-ariel-etc-von-amazon-jk29lp-mi
 # Architecture
 <img src="https://github.com/cin9/hhz_hackathon_dashbuttons/blob/master/Dashbutton%40HHZ%20Architecture.jpg" width="700">
 
+The Dashbuttons have been connected with a Raspberry Pi which functions as an IoT-Hub in this context. From there the script waits for input of the Dashbuttons to actually do something when receiving a signal. In the scope of the IoT-Hackathon a local and a remote call is being made as soon as the Raspberry Pi receives an input. For the Dashbutton, which is used for the presentation, the script on the Raspberry simply executes a command to get to the next slide. Remote calls are being made as soon as one of the other Dashbuttons are pressed (i.e. the ones for the poster). IFTTT is called from the Python script and from there the Services are executed/called.
+
 # Service implementation
 
 The "If This Than That" (IFTTT) web service was used to implement the use case "Service notification for restrooms". For this purpose, a new so-called applet was created. This applet was created with the trigger "Maker Webhooks". It causes the event to be executed when a particular URL is called. The action which is carried out consists of the SMS service of IFTTT and sends an SMS to the mobile phone of the Facility Management staff with the information about a service requirement in the relevant toilet (floor, men's or women's bathroom) and the time of the service call. When you press the Dash button, you are now given the exact trigger URL that activates the applet.
