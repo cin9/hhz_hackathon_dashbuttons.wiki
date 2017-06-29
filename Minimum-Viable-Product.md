@@ -104,3 +104,12 @@ The overall customer experience will benefit from the ability to control the inf
 * By being able to cycle through slides, more slides can be presented and thus the number of information screens can be reduced
 
 The Primary Activity "Marketing & Sales" as well as the support Activitiy “Firm Infrastructure” can benefit from this service.
+
+The use of a physical like-button is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
+
+- Thanks to the very simple way of giving feedback, the number of feedbacks will likely increase
+- Feedback is immediately recorded digitally and does not need to be transmitted
+- Staff can be reduced since no one have to be present to receive the feedback
+- Thanks to the increasing number of feedbacks the company's own services and products can be improved and better adapted to the customers' requirements
+
+The two Primary Activities "Marketing & Sales" and “Service” would benefit the most from the physical like button.
