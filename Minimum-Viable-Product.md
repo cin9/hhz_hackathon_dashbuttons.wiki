@@ -79,7 +79,7 @@ The following illustration shows how a business model can be derived from the us
 
 ## Contribution to the Value Chain
 
-For the Product 1 "Dash Button for Clean Facilities" we demonstrate its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
+For the **Product 1 "Dash Button for Clean Facilities"** we demonstrate its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
 The organization's infrastructure will be optimized through better services. Regular cleaning intervals could be reduced and replaced by "cleaning-on-demand". Benefits would be
 
 * Service when really needed
@@ -87,7 +87,7 @@ The organization's infrastructure will be optimized through better services. Reg
 * happier workforce through a more pleasant stay in the restroom area
 * cost for regular service can be reduced (cleaning personnel can be utilized according to real needs) 
 
-The Support Activities “Firm Infrastructure” and “Human Resource Management” will profit from the IoT Service and thus support all steps down the value chain:
+The Support Activities **“Firm Infrastructure”** and **“Human Resource Management”** will profit from the IoT Service and thus support all steps down the value chain:
 
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png" width="500">
@@ -96,7 +96,7 @@ Value Chain Components, Source: Wikipedia
 
 ***
 
-Product 2 "Dash Button to switch View of a Screen" can also be applicable to all kinds of public or semi-public or private buildings like stations, museums or entrance halls of companies.
+**Product 2 "Dash Button to switch View of a Screen"** can also be applicable to all kinds of public or semi-public or private buildings like stations, museums or entrance halls of companies.
 
 The overall customer experience will benefit from the ability to control the information screen by a Dash button and thus strengthening the customer relationship. Cost savings are also possible.
 
@@ -105,15 +105,15 @@ The overall customer experience will benefit from the ability to control the inf
 * The Dash button-solution is much cheaper than elaborated control panels with similar functionalities
 * By being able to cycle through slides, more slides can be presented and thus the number of information screens can be reduced
 
-The Primary Activity "Marketing & Sales" as well as the support Activitiy “Firm Infrastructure” can benefit from this service.
+The Primary Activity **"Marketing & Sales"** as well as the support Activitiy **“Firm Infrastructure”** can benefit from this service.
 
 ***
 
-The use of a "physical like-button" (Product 3) is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
+The use of a **"physical like-button" (product 3)** is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
 
 - Thanks to the very simple way of giving feedback, the number of feedbacks will likely increase
 - Feedback is immediately recorded digitally and does not need to be transmitted
 - Staff can be reduced since no one have to be present to receive the feedback
 - Thanks to the increasing number of feedbacks the company's own services and products can be improved and better adapted to the customers' requirements
 
-The two Primary Activities "Marketing & Sales" and “Service” would benefit the most from the physical like button.
+The two Primary Activities **"Marketing & Sales"** and **“Service”** would benefit the most from the physical like button.
