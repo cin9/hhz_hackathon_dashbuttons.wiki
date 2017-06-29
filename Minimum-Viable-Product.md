@@ -94,6 +94,8 @@ The Support Activities “Firm Infrastructure” and “Human Resource Managemen
 
 Value Chain Components, Source: Wikipedia
 
+***
+
 Product 2 "Dash Button to switch View of a Screen" can also be applicable to all kinds of public or semi-public or private buildings like stations, museums or entrance halls of companies.
 
 The overall customer experience will benefit from the ability to control the information screen by a Dash button and thus strengthening the customer relationship. Cost savings are also possible.
@@ -105,7 +107,9 @@ The overall customer experience will benefit from the ability to control the inf
 
 The Primary Activity "Marketing & Sales" as well as the support Activitiy “Firm Infrastructure” can benefit from this service.
 
-The use of a physical like-button is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
+***
+
+The use of a "physical like-button" (Product 3) is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
 
 - Thanks to the very simple way of giving feedback, the number of feedbacks will likely increase
 - Feedback is immediately recorded digitally and does not need to be transmitted
