@@ -9,6 +9,13 @@ After clicking the Dash button the facility management is informed and the room 
 
 ### Technical Dimension
 After clicking the Dash button a command is sent to IFTTT which triggers an SMS message which is sent to a pre-defined telephone number. The SMS contains the room number, time and the room news to be checked/cleaned.
+### Business Dimension
+
+**Use Case:**
+
+Cogged toilets and sinks, missing paper and dirty restrooms in general are an annoyance for visitors, employees and students and have a negative impact on the image of the HHZ. Because often a lot of time passes between the inspections of the restrooms by the Facility Management, these problems persist over a longer period of time and can be an annoyance for the same persons again. The person in charge to be contacted in case of need is usually unclear and/or associated with additional expenses. On the other hand, the fact that few lectures are held at various times at the HHZ make it difficult for the Facility Management to efficiently plan control procedures and to avoid superfluous ones. An efficient and cost-effective solution to this problem is to attach a Dash button in each toilet. When the Dash button is pressed, an online service is triggered which sends information on the cleaning requirement directly to the Facility Management's smartphone via push message.
+
+**Business Model Canvas:**
 
 <img src="https://dl.dropbox.com/s/6t763b2dsegvyuv/Foto%2013.06.17%2C%2017%2017%2007.jpg?dl=0" width="500">
 
@@ -25,6 +32,15 @@ On each click of the button the computer simply cycles through different images.
 Clicking the button triggers an event on the computer which makes it change the current view. This is achieved simply by sending a key-command (in our case a mouse click).
 For the use case "Physical like Button" and the "Screen Control", we have to wait at least 40 seconds before we can register the next click on the Dash button. Further hacking events could try to solve this hardware based issue in the Amazon Dash buttons.
 
+### Business Dimension
+
+**Use Case:**
+
+An information screen is found in the lobby of the HHZ. It has no control input and only cycles through different slides. Thus viewers have to wait for the desired information to show up and can't stop at the desired slides to have enough time to read it thoroughly.
+A simple but effective solution to this problem is attaching a Dasg button near the screen. Every time a person pushes the button, the view changes to the next slide and the automatic change of view is timed out for 2 minutes.
+
+**Business Model Canvas:**
+
 ## Product 3: Dash Button as 'like' Button for a Poster Session
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
 
@@ -37,6 +53,8 @@ The feedback function counts the clicks of the button (one for each poster), the
 ### Technical Dimension
 After clicking the Dash button a command is sent to IFTTT which writes an entry into a spreadsheet on Google drive. This file is openly accesible to the host of the poster session.
 
+An information screen is found in the lobby of the HHZ. It has no control input and only cycles through different slides. Thus viewers have to wait for the desired information to show up and can't stop at the desired slides to have enough time to read it thoroughly.
+A simple but effective solution to this problem is attaching a Dasg button near the screen. Every time a person pushes the button, the view changes to the next slide and the automatic change of view is timed out for 2 minutes.
 
 ### Business Dimension
 
