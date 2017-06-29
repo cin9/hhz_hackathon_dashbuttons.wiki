@@ -98,7 +98,7 @@ Value Chain Components, Source: Wikipedia
 
 **Product 2 "Dash Button to switch View of a Screen"** can also be applicable to all kinds of public or semi-public or private buildings like stations, museums or entrance halls of companies.
 
-The overall customer experience will benefit from the ability to control the information screen by a Dash button and thus strengthening the customer relationship. Cost savings are also possible.
+The overall customer experience will benefit from the ability to control the information screen by a Dash button and thus strengthening the customer relationship. Cost savings are also possible:
 
 * Customers don't have to wait for the desired information
 * Customers can read in their own reading rate
