@@ -15,9 +15,11 @@ After clicking the Dash button a command is sent to IFTTT which triggers an SMS 
 
 Cogged toilets and sinks, missing paper and dirty restrooms in general are an annoyance for visitors, employees and students and have a negative impact on the image of the HHZ. Because often a lot of time passes between the inspections of the restrooms by the Facility Management, these problems persist over a longer period of time and can be an annoyance for the same persons again. The person in charge to be contacted in case of need is usually unclear and/or associated with additional expenses. On the other hand, the fact that few lectures are held at various times at the HHZ make it difficult for the Facility Management to efficiently plan control procedures and to avoid superfluous ones. An efficient and cost-effective solution to this problem is to attach a Dash button in each toilet. When the Dash button is pressed, an online service is triggered which sends information on the cleaning requirement directly to the Facility Management's smartphone via push message.
 
+<img src="https://dl.dropbox.com/s/6t763b2dsegvyuv/Foto%2013.06.17%2C%2017%2017%2007.jpg?dl=0" width="500">
+
 **Business Model Canvas:**
 
-<img src="https://dl.dropbox.com/s/6t763b2dsegvyuv/Foto%2013.06.17%2C%2017%2017%2007.jpg?dl=0" width="500">
+![](https://dl.dropbox.com/s/k8kl2v3z0v9uysb/Business%20Model%20Canvas%20Toilet.png?dl=0)
 
 ## Product 2: Dash Button to switch View of a Screen
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp3.png" width="500">
@@ -39,7 +41,11 @@ For the use case "Physical like Button" and the "Screen Control", we have to wai
 An information screen is found in the lobby of the HHZ. It has no control input and only cycles through different slides. Thus viewers have to wait for the desired information to show up and can't stop at the desired slides to have enough time to read it thoroughly.
 A simple but effective solution to this problem is attaching a Dasg button near the screen. Every time a person pushes the button, the view changes to the next slide and the automatic change of view is timed out for 2 minutes.
 
+![](https://dl.dropbox.com/s/26tf1wmdegiyk9a/Use%20Case%20Poster%20Session.png?dl=0)
+
 **Business Model Canvas:**
+
+![](https://dl.dropbox.com/s/c63tyori516xsaa/Business%20Model%20Canvas%20Like-Button.png?dl=0)
 
 ## Product 3: Dash Button as 'like' Button for a Poster Session
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
