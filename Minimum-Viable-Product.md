@@ -45,7 +45,7 @@ A simple but effective solution to this problem is attaching a Dasg button near 
 
 **Business Model Canvas:**
 
-![](https://dl.dropbox.com/s/c63tyori516xsaa/Business%20Model%20Canvas%20Like-Button.png?dl=0)
+![](https://dl.dropbox.com/s/lvj3iy8ehwpjui3/Business%20Model%20Canvas%20infoscreen.png?dl=0)
 
 ## Product 3: Dash Button as 'like' Button for a Poster Session
 <img src="https://raw.githubusercontent.com/cin9/hhz_hackathon_dashbuttons/master/mvp2.png" width="500">
