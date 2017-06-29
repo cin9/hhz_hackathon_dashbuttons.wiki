@@ -98,7 +98,7 @@ Product 2 "Dash Button to switch View of a Screen" can also be applicable to all
 
 The overall customer experience will benefit from the ability to control the information screen by a Dash button and thus strengthening the customer relationship. Cost savings are also possible.
 
-*Customers don't have to wait for the desired information
-*Customers can read in their own reading rate
-*The Dash button-solution is much cheaper than elaborated control panels with similar functionalities
-*By being able to cycle through slides, more slides can be presented and thus the number of information screens can be reduced
+* Customers don't have to wait for the desired information
+* Customers can read in their own reading rate
+* The Dash button-solution is much cheaper than elaborated control panels with similar functionalities
+* By being able to cycle through slides, more slides can be presented and thus the number of information screens can be reduced
