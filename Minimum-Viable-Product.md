@@ -109,7 +109,7 @@ The Primary Activity **"Marketing & Sales"** as well as the support Activitiy **
 
 ***
 
-The use of a **"physical like-button" (product 3)** is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
+The use of a **"physical like-button" (Product 3)** is not restricted to poster sessions or the university context in general, but can also be adopted in all kinds of organizations to obtain more feedback in a cost-effective way:
 
 - Thanks to the very simple way of giving feedback, the number of feedbacks will likely increase
 - Feedback is immediately recorded digitally and does not need to be transmitted
