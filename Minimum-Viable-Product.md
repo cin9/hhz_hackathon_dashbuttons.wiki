@@ -102,3 +102,5 @@ The overall customer experience will benefit from the ability to control the inf
 * Customers can read in their own reading rate
 * The Dash button-solution is much cheaper than elaborated control panels with similar functionalities
 * By being able to cycle through slides, more slides can be presented and thus the number of information screens can be reduced
+
+The Primary Activity "Marketing & Sales" as well as the support Activitiy “Firm Infrastructure” can benefit from this service.
