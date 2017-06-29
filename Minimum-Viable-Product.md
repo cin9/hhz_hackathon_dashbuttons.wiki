@@ -41,7 +41,7 @@ For the use case "Physical like Button" and the "Screen Control", we have to wai
 An information screen is found in the lobby of the HHZ. It has no control input and only cycles through different slides. Thus viewers have to wait for the desired information to show up and can't stop at the desired slides to have enough time to read it thoroughly.
 A simple but effective solution to this problem is attaching a Dasg button near the screen. Every time a person pushes the button, the view changes to the next slide and the automatic change of view is timed out for 2 minutes.
 
-![](https://dl.dropbox.com/s/26tf1wmdegiyk9a/Use%20Case%20Poster%20Session.png?dl=0)
+![](https://dl.dropbox.com/s/na1a7geyhpcq8aa/usecaseinfoscreen.png?dl=0)
 
 **Business Model Canvas:**
 
