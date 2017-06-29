@@ -80,7 +80,7 @@ The following illustration shows how a business model can be derived from the us
 ## Contribution to the Value Chain
 
 For the Product 1 "Dash Button for Clean Facilities" we demonstrate its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
-The organization'S infrastructure will be optimized through better services. Regular cleaning intervals could be reduced and replaced by "cleaning-on-demand". Benefits would be
+The organization's infrastructure will be optimized through better services. Regular cleaning intervals could be reduced and replaced by "cleaning-on-demand". Benefits would be
 
 * Service when really needed
 * more effective and quicker cleaning
