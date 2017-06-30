@@ -9,13 +9,14 @@ After clicking the Dash button the facility management is informed and the room 
 
 ### Technical Dimension
 After clicking the Dash button a command is sent to IFTTT which triggers an SMS message which is sent to a pre-defined telephone number. The SMS contains the room number, time and the room news to be checked/cleaned.
+
+<img src="https://dl.dropbox.com/s/6t763b2dsegvyuv/Foto%2013.06.17%2C%2017%2017%2007.jpg?dl=0" width="500">
+
 ### Business Dimension
 
 **Use Case:**
 
 Cogged toilets and sinks, missing paper and dirty restrooms in general are an annoyance for visitors, employees and students and have a negative impact on the image of the HHZ. Because often a lot of time passes between the inspections of the restrooms by the Facility Management, these problems persist over a longer period of time and can be an annoyance for the same persons again. The person in charge to be contacted in case of need is usually unclear and/or associated with additional expenses. On the other hand, the fact that few lectures are held at various times at the HHZ make it difficult for the Facility Management to efficiently plan control procedures and to avoid superfluous ones. An efficient and cost-effective solution to this problem is to attach a Dash button in each toilet. When the Dash button is pressed, an online service is triggered which sends information on the cleaning requirement directly to the Facility Management's smartphone via push message.
-
-<img src="https://dl.dropbox.com/s/6t763b2dsegvyuv/Foto%2013.06.17%2C%2017%2017%2007.jpg?dl=0" width="500">
 
 **Business Model Canvas:**
 
