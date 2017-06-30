@@ -80,8 +80,9 @@ The following illustration shows how a business model can be derived from the us
 
 ## Contribution to the Value Chain
 
-For the **Product 1 "Dash Button for Clean Facilities"** we demonstrate its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
-The organization's infrastructure will be optimized through better services. Regular cleaning intervals could be reduced and replaced by "cleaning-on-demand". Benefits would be
+For the **Product 1 "Dash Button for Clean Facilities"** we will briefly outline its applicableness in all kind of firms and organizations by showing how the proposed solution can add value to each step of the IoT Value Chain.
+
+Companies can use the IoT technology to automate low level management by collecting a simple "One-Click" User feedback. According to E.Fleisch ("What is the Internet of Things?", January 2014) an IoT-technology can "drastically reduces the cycle time of an operational management cycle" with the three steps "do" (perform a task), "check" (measuring a state) and "act" (sending a notification). This is achieved by automating the "check"-step and often also the "act"-step. The user-feedback will first of all provide a quality measurement of the messy state ("Is the facility really dirty?") and hence create a relevant real-world event ("dirty facility") which will trigger a correction through a notification delivery to the service personnel. The organization's infrastructure will be optimized through better services. Regular cleaning intervals could be reduced and replaced by "cleaning-on-demand". Benefits would be
 
 * Service when really needed
 * more effective and quicker cleaning
@@ -94,6 +95,8 @@ The Support Activities **“Firm Infrastructure”** and **“Human Resource Man
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Porter_Value_Chain.png/750px-Porter_Value_Chain.png" width="500">
 
 Value Chain Components, Source: Wikipedia
+
+As another important aspect the information flow of delivering the "dirty"-event to the service personnel will avoid media breaks too. How does the information flow look like before? A staff member does regularly check/clean the facilities and collect data on a paper sheet, which will later on digitalized in the facility office for verification. This slow and error-prone process can be digitalized by our IoT application, initiated by a simple button press of the user. 
 
 ***
 
